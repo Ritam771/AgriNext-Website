@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgriNext - Smart Drone Solutions</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f5fff5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=1600&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 30px;
+      background: #43a047;
+      color: white;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      background: #2e7d32;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 25px;
+      color: #1b5e20;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      width: 90px;
+      height: 4px;
+      background: #43a047;
+      display: block;
+      margin: 10px auto;
+      border-radius: 10px;
+    }
+
+    .content {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #444;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+      color: #2e7d32;
+      font-size: 1.4rem;
+    }
+
+    .card p {
+      color: #555;
+    }
+
+    .about-section {
+      background: white;
+      border-radius: 20px;
+      padding: 50px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    }
+
+    .contact {
+      background: linear-gradient(to right, #1b5e20, #43a047);
+      color: white;
+      text-align: center;
+      border-radius: 20px;
+      padding: 70px 20px;
+      margin-bottom: 50px;
+    }
+
+    .contact h2 {
+      color: white;
+    }
+
+    .contact h2::after {
+      background: white;
+    }
+
+    .contact p {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.95rem;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 768px) {
+      header h1 {
+        font-size: 2.7rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      h2 {
+        font-size: 2rem;
+      }
+
+      .about-section {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero-content">
+      <h1>AgriNext</h1>
+      <p>
+        Smart Drone Solutions for Modern Farming.<br>
+        Helping farmers increase productivity using affordable drone technology.
+      </p>
+      <a href="#contact" class="btn">Book a Demo</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>The Problem</h2>
+    <div class="content">
+      Farmers face huge financial losses due to unpredictable weather,
+      pest attacks, crop diseases, and lack of access to modern farming tools.
+      Many small farmers cannot afford expensive technology.
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Solution</h2>
+    <div class="content">
+      AgriNext provides affordable drone-sharing services for villages.
+      Farmers can use drones for crop monitoring, pesticide spraying,
+      soil analysis, and damage assessment without buying costly equipment.
+    </div>
+
+    <div class="features">
+      <div class="card">
+        <h3>Crop Monitoring</h3>
+        <p>Detect crop issues early using smart drone technology.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pesticide Spraying</h3>
+        <p>Fast and efficient spraying with reduced chemical waste.</p>
+      </div>
+
+      <div class="card">
+        <h3>Soil Analysis</h3>
+        <p>Understand soil conditions for better farming decisions.</p>
+      </div>
+
+      <div class="card">
+        <h3>GPS Mapping</h3>
+        <p>Accurate field mapping for precision agriculture.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Choose AgriNext?</h2>
+
+    <div class="features">
+      <div class="card">
+        <h3>Save Time</h3>
+        <p>Cover large farming areas quickly and efficiently.</p>
+      </div>
+
+      <div class="card">
+        <h3>Reduce Costs</h3>
+        <p>Affordable drone-sharing removes high ownership costs.</p>
+      </div>
+
+      <div class="card">
+        <h3>Increase Productivity</h3>
+        <p>Improve crop health and farming efficiency.</p>
+      </div>
+
+      <div class="card">
+        <h3>Eco-Friendly</h3>
+        <p>Optimized pesticide use reduces environmental impact.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section">
+    <h2>About Us</h2>
+    <div class="content">
+      AgriNext is an Agri-Tech initiative developed by students of
+      Institute of Engineering & Management, Kolkata.
+      Our mission is to make advanced farming technology accessible
+      and affordable for every farmer.
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: jeet@gmail.com</p>
+    <p>Phone: +91 8801832130</p>
+    <p>Location: Kolkata, India</p>
+    <br>
+    <a href="#" class="btn">Book a Demo</a>
+  </section>
+
+  <footer>
+    <p>© 2026 AgriNext | Smart Farming for a Better Future</p>
+  </footer>
+
+</body>
+</html>
